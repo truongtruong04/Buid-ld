@@ -1,0 +1,24 @@
+.topnav {
+  background-color: #000000;
+  overflow: hidden;
+}
+
+.topnav a {
+  float: left;
+  color: #e0e0e0; /* Màu xám sáng, dịu mắt */
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+  transition: 0.3s;
+}
+
+.topnav a:hover {
+  background-color: #1a1a1a;
+  color: #00ffff; /* Màu cyan nổi bật khi hover */
+}
+
+.topnav a.active {
+  background-color: #00ffff;
+  color: #000000;
+}
