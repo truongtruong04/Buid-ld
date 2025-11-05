@@ -2,7 +2,7 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { type ReactNode, useState } from "react";
 import { type State, WagmiProvider } from "wagmi";
-import { BrowserRouter as Router, Routes, Route, Link } from "react-router-dom";
+import { BrowserRouter as Router, Routes, Route, Link, Navigate } from "react-router-dom";
 
 import Nav from "./Navigation/Nav";
 import Home from "./Navigation/Home";
@@ -20,13 +20,16 @@ function App() {
     <Router>
         <Nav />
           <Routes>
+            {/* Make Home the default for root and fallback so visiting '/' shows Home */}
+            <Route path="/" element={<Home />} />
             <Route path="/home" element={<Home />} />
             <Route path="/priceOracle" element={<PriceOracle />} />
             <Route path="/collateralManager" element={<CollateralManager />} />
             <Route path="/lendingPool" element={<LendingPool />} />
             <Route path="/borrower" element={<Borrower />} />
             <Route path="/interestRate" element={<InterestRate />} />
-
+            {/* fallback: any unknown path -> Home */}
+            <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
       </Router>
   )

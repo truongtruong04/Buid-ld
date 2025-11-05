@@ -6,7 +6,7 @@ const Home = () => {
 
     return (
         <div className="home-container">
-            Welcome to my project
+            Chào mừng bạn đến với trang chủ!
         </div>
     );
 };

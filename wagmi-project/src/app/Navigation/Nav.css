@@ -5,7 +5,7 @@
 
 .topnav a {
   float: left;
-  color: #e0e0e0; /* Màu xám sáng, dịu mắt */
+  color: #8e0af3; 
   text-align: center;
   padding: 14px 16px;
   text-decoration: none;
@@ -15,7 +15,7 @@
 
 .topnav a:hover {
   background-color: #1a1a1a;
-  color: #00ffff; /* Màu cyan nổi bật khi hover */
+  color: #00ffff; 
 }
 
 .topnav a.active {
